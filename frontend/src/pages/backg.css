@@ -1,0 +1,13 @@
+.backg{
+    padding-bottom: 150px;
+    background: url("https://www.scisports.com/wp-content/uploads/2019/12/08_BG-800x450.png") no-repeat center ;
+    background-size: cover;
+    width: 100vw;                      /* Full viewport width */
+    height: 100vh;                     /* Full viewport height */
+    overflow: hidden;                  /* Hides any overflow */
+    
+}
+.table-container {
+    overflow-y: auto;
+    max-height: 300px;
+}
